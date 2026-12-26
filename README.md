@@ -45,7 +45,7 @@ Actualmente curso una Licenciatura en Diseño Gráfico y estoy construyendo mi a
 ## 🧩 Productos Digitize
 
 - **Pulsalize Studio:** planificador de contenido de Instagram y presupuesto publicitario. PWA que funciona sin conexión, con los datos en el dispositivo, y app de escritorio para Windows. *Astro · React · Tauri · Playwright*
-- **Gridize:** compositor de layouts en grilla con snap magnético y exportación a PNG y video. *Astro · JavaScript · Canvas* · 🔗 [Probar](https://gridize.vercel.app)
+- **Gridize:** compositor de layouts en grilla con snap magnético y exportación a PNG y video. *Astro · JavaScript · Canvas*
 
 ## 🎨 Sistema de diseño
 
